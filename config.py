@@ -49,7 +49,7 @@ EMBEDDING_DIMENSIONS = int(_get("EMBEDDING_DIMENSIONS", "1024"))
 GROQ_MODEL = _get("GROQ_MODEL", "llama-3.3-70b-versatile")
 
 # --- Judge LLM (Gemini) ----------------------------------------------------
-GEMINI_MODEL = _get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = _get("GEMINI_MODEL", "gemini-2.5-flash-lite")
 
 # --- Chunking ---------------------------------------------------------------
 # Word-based chunking with a small overlap (~10%) as requested.
